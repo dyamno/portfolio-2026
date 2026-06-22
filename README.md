@@ -50,3 +50,4 @@ src/
 - The contact section's animated background is a hand-written WebGL fragment shader (no external 3D library needed) that only renders while the section is in the viewport (`IntersectionObserver`), pausing elsewhere to save battery/GPU.
 - Replace placeholder copy (email, social links, project details) directly in the relevant component files under `src/components/`.
 - This project was scaffolded by hand in a sandboxed environment without npm registry access, so dependencies have not been installed or build-tested here. Run `npm install && npm run build` locally to confirm a clean production build before deploying.
+# portfolio-2026
