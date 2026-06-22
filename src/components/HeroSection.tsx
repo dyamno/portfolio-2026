@@ -20,7 +20,7 @@ const POSITIONS = [
   { top: '20%', left: '34%' }, { top: '20%', left: '64%' }
 ];
 
-export default function HeroSection({ ready }: { ready: boolean }) {
+const HeroSection = ({ ready = false }: { ready?: boolean }) => {
   useEffect(() => {
     if (!ready) return;
 
@@ -107,4 +107,6 @@ export default function HeroSection({ ready }: { ready: boolean }) {
       </div>
     </div>
   );
-}
+};
+
+export default HeroSection;
